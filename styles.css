@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0;
+  padding: 20px;
+}
+
+nav a {
+  margin-right: 15px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px 16px;
+  text-align: left;
+  border: 1px solid #999;
+}
+
+img,
+iframe,
+video {
+  max-width: 100%;
+}
+
+figure {
+  margin: 20px 0;
+}
+
+figcaption {
+  font-style: italic;
+  color: #555;
+  margin-top: 6px;
+}
+
+header {
+  border-bottom: 2px solid #2e7d32;
+  margin-bottom: 20px;
+}
+
+footer {
+  border-top: 1px solid #999;
+  margin-top: 30px;
+  padding-top: 10px;
+  font-size: 0.9em;
+  color: #555;
+}
